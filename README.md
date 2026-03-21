@@ -1,3 +1,5 @@
+[![MCP Server](https://glama.ai/mcp/servers/rog0x/mcp-color-tools/badges/score.svg)](https://glama.ai/mcp/servers/rog0x/mcp-color-tools)
+
 # mcp-color-tools
 
 MCP server providing color manipulation and design tools for AI agents.
