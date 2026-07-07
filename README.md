@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/rog0x-mcp-color-tools-badge.png)](https://mseep.ai/app/rog0x-mcp-color-tools)
+
 
 # mcp-color-tools
 
